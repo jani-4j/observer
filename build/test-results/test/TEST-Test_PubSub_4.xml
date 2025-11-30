@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test_PubSub_4" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-11-30T00:12:46.122Z" hostname="DESKTOP-U22OJOM" time="0.836">
+  <properties/>
+  <testcase name="can_inject_DataSource_to_PriceFeed()" classname="Test_PubSub_4" time="0.016"/>
+  <testcase name="can_parametrize_data_type_in_publisher()" classname="Test_PubSub_4" time="0.001"/>
+  <testcase name="HttpDataSource_get_real_data()" classname="Test_PubSub_4" time="0.811"/>
+  <testcase name="can_parametrize_data_type_in_subscriber()" classname="Test_PubSub_4" time="0.002"/>
+  <system-out><![CDATA[Błąd pobierania danych: Received fatal alert: unrecognized_name
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

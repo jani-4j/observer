@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test_PubSub_3" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-30T00:12:45.952Z" hostname="DESKTOP-U22OJOM" time="0.158">
+  <properties/>
+  <testcase name="subscriber_get_update()" classname="Test_PubSub_3" time="0.108"/>
+  <testcase name="PriceLog_is_subscriber()" classname="Test_PubSub_3" time="0.018"/>
+  <testcase name="can_unsubscribe()" classname="Test_PubSub_3" time="0.001"/>
+  <testcase name="PriceLog_creates_log_file()" classname="Test_PubSub_3" time="0.007"/>
+  <testcase name="PriceFeed_has_publisher()" classname="Test_PubSub_3" time="0.016"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
